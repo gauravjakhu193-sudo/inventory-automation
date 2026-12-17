@@ -1,0 +1,7 @@
+sku,name,quantity,reorder_level,target_stock,supplier
+A100,USB Cable,45,20,100,TechSupply Ltd
+A101,Wireless Mouse,8,15,60,TechSupply Ltd
+A102,Keyboard,15,15,50,KeyCo
+A103,HDMI Cable,0,10,40,TechSupply Ltd
+A104,Laptop Stand,32,10,40,DeskWorks
+A105,Webcam,4,5,25,CamWorld

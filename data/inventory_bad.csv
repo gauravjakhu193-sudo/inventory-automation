@@ -1,0 +1,7 @@
+sku,name,quantity,reorder_level,target_stock,supplier
+B100,Stapler,50,10,80,OfficeCo
+B101,Notebook,abc,10,80,OfficeCo
+,Pen Pack,20,10,60,OfficeCo
+B103,Tape,-5,10,60,OfficeCo
+B104,Scissors,3,10,40,OfficeCo
+B100,Stapler duplicate,50,10,80,OfficeCo

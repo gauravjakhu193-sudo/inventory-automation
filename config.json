@@ -1,0 +1,5 @@
+{
+  "input_file": "data/inventory.csv",
+  "report_file": "output/reorder_report.csv",
+  "log_file": "logs/automation.log"
+}
