@@ -50,3 +50,9 @@ logs/                     run logs (ignored by Git)
 
 ## Limitations
 CSV input only; no email or database yet; assumes one supplier per item.
+## Troubleshooting
+
+- Missing input file — Check the input_file path in config.json.
+- Missing columns — Check that the CSV contains all required headers.
+- Rejected rows — Open the log file to find the row numbers and errors.
+- Python not recognised — Check that Python is installed and available in your terminal.
